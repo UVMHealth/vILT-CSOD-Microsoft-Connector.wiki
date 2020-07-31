@@ -1,4 +1,7 @@
-# Additional Info
+COVID-19 put us on the fast track to moving most of our training to virtual meetings. We use Microsoft Teams for our online meetings and our Learning Management System is [Cornerstone](https://www.cornerstoneondemand.com/). At the time of development, neither Cornerstone or Microsoft had a Cornerstone-to-Teams connector available. Other companies in similar situations told us they had paid for third party solutions or developed a solution in-house. 
+
+This repository is a "clean" version of the solution we have developed and tested for our organization. 
+
 ## Design Decision FAQ
 **Q:** Why use a service account with a mailbox to store the meetings?
 
